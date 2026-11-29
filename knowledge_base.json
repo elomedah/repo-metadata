@@ -6,15 +6,7 @@
     "question": "Comment s'appelle le dépôt ?",
     "answer": "Le dépôt s'appelle « repo-metadata ».",
     "context": "Le fichier README.md contient le titre « repo-metadata ».",
-    "sources": [
-      {
-        "path": "README.md",
-        "link": "https://github.com/elomedah/repo-metadata/blob/main/README.md",
-        "section": "Titre",
-        "line_start": 1,
-        "line_end": 1
-      }
-    ]
+    "link": "https://github.com/elomedah/repo-metadata/blob/main/README.md"
   },
   {
     "id": "repo-metadata-002",
@@ -23,15 +15,7 @@
     "question": "Quel est le contenu du fichier README ?",
     "answer": "Le fichier README contient uniquement le titre du dépôt : « repo-metadata ». Aucune autre documentation n'est actuellement présente.",
     "context": "Le fichier README.md ne contient qu'une ligne contenant le titre Markdown « repo-metadata ».",
-    "sources": [
-      {
-        "path": "README.md",
-        "link": "https://github.com/elomedah/repo-metadata/blob/main/README.md",
-        "section": "Titre",
-        "line_start": 1,
-        "line_end": 1
-      }
-    ]
+    "link": "https://github.com/elomedah/repo-metadata/blob/main/README.md"
   },
   {
     "id": "ia-001",
@@ -40,15 +24,7 @@
     "question": "Quel est le rôle du dépôt elomedah/ia ?",
     "answer": "Le dépôt propose un parcours pédagogique en intelligence artificielle, du rappel Python et du machine learning jusqu’aux modèles génératifs, aux agents IA, au MLOps, au déploiement et à un projet fil rouge.",
     "context": "Le README décrit un parcours progressif regroupant plusieurs modules et travaux pratiques.",
-    "sources": [
-      {
-        "path": "README.md",
-        "link": "https://github.com/elomedah/ia/blob/main/README.md",
-        "section": "Présentation",
-        "line_start": 1,
-        "line_end": 7
-      }
-    ]
+    "link": "https://github.com/elomedah/ia/blob/main/README.md"
   },
   {
     "id": "ia-002",
@@ -57,15 +33,7 @@
     "question": "Quels sont les principaux modules du parcours IA ?",
     "answer": "Le parcours comprend l’IA générative, les agents IA, les pipelines MLOps, la visualisation des données, le déploiement des services IA et un projet d’implémentation Big Data et IA.",
     "context": "Le tableau du programme présente six domaines de formation.",
-    "sources": [
-      {
-        "path": "README.md",
-        "link": "https://github.com/elomedah/ia/blob/main/README.md",
-        "section": "Programme",
-        "line_start": 9,
-        "line_end": 20
-      }
-    ]
+    "link": "https://github.com/elomedah/ia/blob/main/README.md"
   },
   {
     "id": "ia-003",
@@ -74,15 +42,7 @@
     "question": "Quels prérequis sont recommandés avant les travaux pratiques ?",
     "answer": "Des bases en Python, Git, HTTP et machine learning sont recommandées.",
     "context": "Le README indique que les premiers travaux MLOps accompagnent la préparation de l’environnement.",
-    "sources": [
-      {
-        "path": "README.md",
-        "link": "https://github.com/elomedah/ia/blob/main/README.md",
-        "section": "Prérequis",
-        "line_start": 54,
-        "line_end": 57
-      }
-    ]
+    "link": "https://github.com/elomedah/ia/blob/main/README.md"
   },
   {
     "id": "ia-004",
@@ -91,15 +51,7 @@
     "question": "Quel contenu couvre le module IA générative ?",
     "answer": "Le module IA générative couvre les modèles génératifs, la formulation des instructions et l’enrichissement des réponses à partir de données documentaires grâce au RAG.",
     "context": "Cette description figure dans le tableau du programme.",
-    "sources": [
-      {
-        "path": "README.md",
-        "link": "https://github.com/elomedah/ia/blob/main/README.md",
-        "section": "Programme",
-        "line_start": 12,
-        "line_end": 16
-      }
-    ]
+    "link": "https://github.com/elomedah/ia/blob/main/README.md"
   },
   {
     "id": "ia-005",
@@ -108,15 +60,7 @@
     "question": "Que fournit le kit de démarrage du TP RAG ?",
     "answer": "Le kit fournit l’arborescence, le corpus, les configurations, les squelettes de code, les notebooks Colab, les tests et cinq questions du jeu de test.",
     "context": "Les participants complètent les fonctions TODO, la justification du chunking, dix questions supplémentaires et les rapports.",
-    "sources": [
-      {
-        "path": "02-generative-ia/tps/fm02-tp-rag/README.md",
-        "link": "https://github.com/elomedah/ia/blob/main/02-generative-ia/tps/fm02-tp-rag/README.md",
-        "section": "Présentation",
-        "line_start": 1,
-        "line_end": 6
-      }
-    ]
+    "link": "https://github.com/elomedah/ia/blob/main/02-generative-ia/tps/fm02-tp-rag/README.md"
   },
   {
     "id": "ia-006",
@@ -125,15 +69,7 @@
     "question": "Quel corpus est utilisé dans le TP RAG ?",
     "answer": "Le TP utilise un corpus fictif de documentation interne de l’entreprise Orbitale, contenant notamment des congés, le télétravail, la sécurité informatique, les notes de frais, l’onboarding, le support et la formation.",
     "context": "Les formats du corpus sont volontairement variés et peuvent contenir des pièges de traitement.",
-    "sources": [
-      {
-        "path": "02-generative-ia/tps/fm02-tp-rag/README.md",
-        "link": "https://github.com/elomedah/ia/blob/main/02-generative-ia/tps/fm02-tp-rag/README.md",
-        "section": "Le corpus",
-        "line_start": 43,
-        "line_end": 45
-      }
-    ]
+    "link": "https://github.com/elomedah/ia/blob/main/02-generative-ia/tps/fm02-tp-rag/README.md"
   },
   {
     "id": "ia-007",
@@ -142,15 +78,7 @@
     "question": "Que doit réaliser le premier TP RAG ?",
     "answer": "Le TP 1 consiste à charger le corpus, implémenter un chunking justifié, vectoriser les documents avec sentence-transformers, indexer les chunks dans ChromaDB, connecter la recherche au LLM et créer une interface Gradio.",
     "context": "Les livrables comprennent le README complété, le code et cinq exemples de questions-réponses.",
-    "sources": [
-      {
-        "path": "02-generative-ia/tps/fm02-tp-rag/README.md",
-        "link": "https://github.com/elomedah/ia/blob/main/02-generative-ia/tps/fm02-tp-rag/README.md",
-        "section": "TP 1",
-        "line_start": 47,
-        "line_end": 52
-      }
-    ]
+    "link": "https://github.com/elomedah/ia/blob/main/02-generative-ia/tps/fm02-tp-rag/README.md"
   },
   {
     "id": "ia-008",
@@ -159,15 +87,7 @@
     "question": "Quelle configuration RAG est utilisée par défaut dans TP1 ?",
     "answer": "La configuration TP1 utilise des chunks fixes de 500 caractères avec un chevauchement de 50, le modèle d’embeddings BAAI/bge-m3, top-k égal à 3, sans reranking, une température à 0 et le fournisseur Ollama ou Gemini selon le mode automatique.",
     "context": "La configuration est définie dans le fichier tp1.yaml.",
-    "sources": [
-      {
-        "path": "02-generative-ia/tps/fm02-tp-rag/config/tp1.yaml",
-        "link": "https://github.com/elomedah/ia/blob/main/02-generative-ia/tps/fm02-tp-rag/config/tp1.yaml",
-        "section": "Configuration",
-        "line_start": 1,
-        "line_end": 12
-      }
-    ]
+    "link": "https://github.com/elomedah/ia/blob/main/02-generative-ia/tps/fm02-tp-rag/config/tp1.yaml"
   },
   {
     "id": "ia-009",
@@ -176,15 +96,7 @@
     "question": "Comment démarrer le TP RAG sans GPU ?",
     "answer": "Sans GPU, il faut créer une clé gratuite Google AI Studio, ajouter GEMINI_API_KEY dans les secrets Colab et le pipeline bascule automatiquement sur Gemini. Les données réelles confidentielles ne doivent pas être envoyées à une API.",
     "context": "Cette alternative est proposée après les instructions Colab avec GPU.",
-    "sources": [
-      {
-        "path": "02-generative-ia/tps/fm02-tp-rag/README.md",
-        "link": "https://github.com/elomedah/ia/blob/main/02-generative-ia/tps/fm02-tp-rag/README.md",
-        "section": "Démarrer sur Google Colab",
-        "line_start": 35,
-        "line_end": 38
-      }
-    ]
+    "link": "https://github.com/elomedah/ia/blob/main/02-generative-ia/tps/fm02-tp-rag/README.md"
   },
   {
     "id": "ia-010",
@@ -193,15 +105,7 @@
     "question": "Que doit contenir le TP 2 d’évaluation RAG ?",
     "answer": "Le TP 2 demande un jeu de test de quinze questions avec Ground Truth, la comparaison des configurations A et B, des scores déterministes et DeepEval, des traces Langfuse et un rapport recommandant une configuration.",
     "context": "Les livrables incluent testset.jsonl, les résultats et le rapport comparatif.",
-    "sources": [
-      {
-        "path": "02-generative-ia/tps/fm02-tp-rag/README.md",
-        "link": "https://github.com/elomedah/ia/blob/main/02-generative-ia/tps/fm02-tp-rag/README.md",
-        "section": "TP 2",
-        "line_start": 54,
-        "line_end": 64
-      }
-    ]
+    "link": "https://github.com/elomedah/ia/blob/main/02-generative-ia/tps/fm02-tp-rag/README.md"
   },
   {
     "id": "ia-011",
@@ -210,15 +114,7 @@
     "question": "Quelles sont les quatre étapes du parcours MLOps ?",
     "answer": "Le parcours comporte l’introduction et les premiers modèles, le suivi des expériences avec MLflow, l’orchestration de l’entraînement, puis le déploiement et le monitoring.",
     "context": "Chaque étape réutilise les données, le code ou les modèles des étapes précédentes.",
-    "sources": [
-      {
-        "path": "04-mlops/README.md",
-        "link": "https://github.com/elomedah/ia/blob/main/04-mlops/README.md",
-        "section": "Les quatre étapes",
-        "line_start": 10,
-        "line_end": 18
-      }
-    ]
+    "link": "https://github.com/elomedah/ia/blob/main/04-mlops/README.md"
   },
   {
     "id": "ia-012",
@@ -227,15 +123,7 @@
     "question": "Quel cas d’usage guide le parcours MLOps ?",
     "answer": "Le fil conducteur est la prédiction de la durée des trajets Yellow Taxi : le parcours mène d’un notebook jusqu’à une API et des rapports de monitoring.",
     "context": "Ce cas d’usage accompagne toutes les étapes du parcours MLOps.",
-    "sources": [
-      {
-        "path": "04-mlops/README.md",
-        "link": "https://github.com/elomedah/ia/blob/main/04-mlops/README.md",
-        "section": "Présentation",
-        "line_start": 1,
-        "line_end": 8
-      }
-    ]
+    "link": "https://github.com/elomedah/ia/blob/main/04-mlops/README.md"
   },
   {
     "id": "ia-013",
@@ -244,15 +132,7 @@
     "question": "Que doit produire le suivi des expériences avec MLflow ?",
     "answer": "L’interface MLflow doit présenter au moins deux exécutions de la même expérience, avec les paramètres, une métrique d’évaluation et le modèle enregistré comme artefact.",
     "context": "Le TP vise à rendre les entraînements comparables et traçables.",
-    "sources": [
-      {
-        "path": "04-mlops/02-track-experiences/README.md",
-        "link": "https://github.com/elomedah/ia/blob/main/04-mlops/02-track-experiences/README.md",
-        "section": "Résultat attendu",
-        "line_start": 27,
-        "line_end": 29
-      }
-    ]
+    "link": "https://github.com/elomedah/ia/blob/main/04-mlops/02-track-experiences/README.md"
   },
   {
     "id": "ia-014",
@@ -261,15 +141,7 @@
     "question": "Quel est l’objectif du TP d’orchestration MLOps ?",
     "answer": "Le TP transforme les opérations d’entraînement en workflow reproductible en découpant le traitement en étapes, en définissant leurs dépendances, en transmettant des paramètres et en reprenant une exécution après échec.",
     "context": "Le workflow doit enregistrer le modèle dans MLflow après validation.",
-    "sources": [
-      {
-        "path": "04-mlops/03-orchestration-deployment/README.md",
-        "link": "https://github.com/elomedah/ia/blob/main/04-mlops/03-orchestration-deployment/README.md",
-        "section": "Objectifs",
-        "line_start": 5,
-        "line_end": 12
-      }
-    ]
+    "link": "https://github.com/elomedah/ia/blob/main/04-mlops/03-orchestration-deployment/README.md"
   },
   {
     "id": "ia-015",
@@ -278,15 +150,7 @@
     "question": "Comment peut-on déployer le modèle dans ce parcours ?",
     "answer": "Le modèle peut être exposé avec FastAPI, déployé dans Docker et accompagné d’une analyse de dérive ou de qualité des prédictions avec Evidently.",
     "context": "Cette étape produit une API de prédiction et des rapports de monitoring.",
-    "sources": [
-      {
-        "path": "04-mlops/README.md",
-        "link": "https://github.com/elomedah/ia/blob/main/04-mlops/README.md",
-        "section": "Les quatre étapes",
-        "line_start": 14,
-        "line_end": 18
-      }
-    ]
+    "link": "https://github.com/elomedah/ia/blob/main/04-mlops/README.md"
   },
   {
     "id": "ia-016",
@@ -295,15 +159,7 @@
     "question": "Quels projets fil rouge sont proposés ?",
     "answer": "Deux projets sont proposés : un assistant IA d’entreprise basé sur l’ingestion de données, le RAG, les agents et le déploiement, ou une plateforme de recrutement intelligente avec analyse de CV, matching, synthèses et agents.",
     "context": "Ces deux pistes mobilisent les compétences des différents modules du parcours.",
-    "sources": [
-      {
-        "path": "projet/README.md",
-        "link": "https://github.com/elomedah/ia/blob/main/projet/README.md",
-        "section": "Projet fil rouge",
-        "line_start": 1,
-        "line_end": 4
-      }
-    ]
+    "link": "https://github.com/elomedah/ia/blob/main/projet/README.md"
   },
   {
     "id": "ia-017",
@@ -312,14 +168,6 @@
     "question": "Quelle commande permet de tester rapidement le TP RAG ?",
     "answer": "La commande python -m pytest lance les tests sans GPU ; ils utilisent un faux modèle d’embeddings et un faux LLM pour vérifier rapidement les composants du pipeline.",
     "context": "Le TP fournit également une commande ciblée pour exclure les tests TP2 et bonus.",
-    "sources": [
-      {
-        "path": "02-generative-ia/tps/fm02-tp-rag/README.md",
-        "link": "https://github.com/elomedah/ia/blob/main/02-generative-ia/tps/fm02-tp-rag/README.md",
-        "section": "Tests rapides sans GPU",
-        "line_start": 37,
-        "line_end": 40
-      }
-    ]
+    "link": "https://github.com/elomedah/ia/blob/main/02-generative-ia/tps/fm02-tp-rag/README.md"
   }
 ]
