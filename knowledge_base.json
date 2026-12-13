@@ -169,5 +169,23 @@
     "answer": "La commande python -m pytest lance les tests sans GPU ; ils utilisent un faux modèle d’embeddings et un faux LLM pour vérifier rapidement les composants du pipeline.",
     "context": "Le TP fournit également une commande ciblée pour exclure les tests TP2 et bonus.",
     "link": "https://github.com/elomedah/ia/blob/main/02-generative-ia/tps/fm02-tp-rag/README.md"
+  },
+  {
+    "id": "ia-018",
+    "repository": "ia",
+    "section": "Examen",
+    "question": "Comment se déroule l’examen et quelles notes sont prises en compte ?",
+    "answer": "L’examen comporte deux évaluations : une note écrite et une note pour le projet.",
+    "context": "Les modalités détaillées et la pondération de ces deux notes ne sont pas précisées.",
+    "link": "https://github.com/elomedah/ia/blob/main/projet/README.md"
+  },
+  {
+    "id": "ia-019",
+    "repository": "ia",
+    "section": "Examen",
+    "question": "Une appréciation individuelle est-elle donnée si le projet est réalisé en groupe ?",
+    "answer": "Oui. Même si le projet est réalisé en groupe, une appréciation est donnée à chaque étudiant individuellement.",
+    "context": "L’appréciation concerne chaque étudiant, y compris lorsque le projet est collectif.",
+    "link": "https://github.com/elomedah/repo-metadata/blob/main/knowledge_base.json"
   }
 ]
