@@ -187,5 +187,302 @@
     "answer": "Oui. Même si le projet est réalisé en groupe, une appréciation est donnée à chaque étudiant individuellement.",
     "context": "L’appréciation concerne chaque étudiant, y compris lorsque le projet est collectif.",
     "link": "https://github.com/elomedah/repo-metadata/blob/main/knowledge_base.json"
+  },
+  {
+    "id": "big-data-001",
+    "repository": "big-data",
+    "section": "Organisation du module",
+    "question": "Quel est le volume horaire du module Big Data et comment est-il organisé ?",
+    "answer": "Le module dure 28 heures : sept séances de cours et travaux pratiques de 3 h 30, puis une séance finale de projet de 3 h 30.",
+    "context": "Le syllabus répartit le module sur huit séances au total.",
+    "link": "https://github.com/elomedah/big-data/blob/main/infra-hadoop/syllabus.md"
+  },
+  {
+    "id": "big-data-002",
+    "repository": "big-data",
+    "section": "Projet fil rouge",
+    "question": "Quel est le contexte du projet fil rouge Big Data ?",
+    "answer": "Le projet consiste à concevoir une plateforme de stockage à froid pour archiver plusieurs années de journaux techniques d’une institution financière, dans un contexte inspiré du règlement DORA.",
+    "context": "Le stockage et l’archivage à long terme sont au cœur du projet.",
+    "link": "https://github.com/elomedah/big-data/blob/main/infra-hadoop/syllabus.md"
+  },
+  {
+    "id": "big-data-003",
+    "repository": "big-data",
+    "section": "Projet fil rouge",
+    "question": "Les plateformes de monitoring en temps réel font-elles partie du périmètre du projet DORA ?",
+    "answer": "Non. Les plateformes de monitoring en temps réel, comme Elasticsearch, sont hors périmètre du projet et servent uniquement à contextualiser l’architecture globale.",
+    "context": "Le projet se concentre sur le stockage à froid des journaux techniques.",
+    "link": "https://github.com/elomedah/big-data/blob/main/infra-hadoop/syllabus.md"
+  },
+  {
+    "id": "big-data-004",
+    "repository": "big-data",
+    "section": "Programme",
+    "question": "Quelles sont les étapes principales du module Hadoop et Big Data ?",
+    "answer": "Le module aborde l’introduction à Hadoop, HDFS, YARN, MapReduce et Spark, puis Hive, HBase et enfin un projet final intégrant ces technologies.",
+    "context": "Le syllabus organise ces sujets sur sept séances de cours et travaux pratiques, suivies d’une séance de projet.",
+    "link": "https://github.com/elomedah/big-data/blob/main/infra-hadoop/syllabus.md"
+  },
+  {
+    "id": "big-data-005",
+    "repository": "big-data",
+    "section": "Projet fil rouge",
+    "question": "Quels composants doivent être utilisés dans le projet d’industrialisation DORA ?",
+    "answer": "Le projet utilise HDFS pour stocker les zones du Data Lake, Spark pour les traitements distribués, Hive pour exposer les données avec des tables externes et HBase pour les accès rapides ciblés.",
+    "context": "Le projet demande aussi des contrôles de qualité, des éléments d’audit et la justification des choix techniques.",
+    "link": "https://github.com/elomedah/big-data/blob/main/tp/08-dora-industrialisation/README.md"
+  },
+  {
+    "id": "big-data-006",
+    "repository": "big-data",
+    "section": "HDFS",
+    "question": "À quoi servent le NameNode et les DataNodes dans HDFS ?",
+    "answer": "Le NameNode gère les métadonnées du système de fichiers, tandis que les DataNodes stockent les blocs de données. HDFS répartit les fichiers en blocs et peut les répliquer pour tolérer les pannes.",
+    "context": "Le TP HDFS porte sur l’architecture, les blocs, la réplication et l’administration des fichiers.",
+    "link": "https://github.com/elomedah/big-data/blob/main/tp/02-hdfs/README.md"
+  },
+  {
+    "id": "big-data-007",
+    "repository": "big-data",
+    "section": "Data Lake",
+    "question": "Quel est le rôle des zones raw, archive, processed et audit du Data Lake ?",
+    "answer": "La zone raw conserve les données brutes dans leur format d’origine, archive conserve les données historisées à long terme, processed contient les données transformées ou enrichies et audit conserve les traces de contrôle et les preuves de traitement.",
+    "context": "Cette organisation est utilisée pour le projet de stockage à froid et de traçabilité DORA.",
+    "link": "https://github.com/elomedah/big-data/blob/main/tp/02-hdfs/README.md"
+  },
+  {
+    "id": "big-data-008",
+    "repository": "big-data",
+    "section": "HDFS",
+    "question": "Quelle limite faut-il prendre en compte pour les exercices de réplication HDFS en Docker local ?",
+    "answer": "L’environnement Docker local ne possède qu’un seul DataNode. Il permet d’observer les commandes et l’état sous-répliqué, mais ne peut pas satisfaire réellement un facteur de réplication supérieur à 1.",
+    "context": "Sur le cluster du cours, plusieurs DataNodes peuvent permettre de créer les réplicas demandés.",
+    "link": "https://github.com/elomedah/big-data/blob/main/tp/02-hdfs/README.md"
+  },
+  {
+    "id": "big-data-009",
+    "repository": "big-data",
+    "section": "YARN",
+    "question": "Quels sont les principaux composants de YARN ?",
+    "answer": "YARN comprend le ResourceManager, qui arbitre les ressources, les NodeManagers, qui exécutent les containers sur les machines, l’ApplicationMaster propre à chaque application et les containers auxquels sont attribuées de la mémoire et des ressources CPU.",
+    "context": "Le TP présente YARN comme le gestionnaire des ressources et des applications Hadoop.",
+    "link": "https://github.com/elomedah/big-data/blob/main/tp/03-yarn-mapreduce/README.md"
+  },
+  {
+    "id": "big-data-010",
+    "repository": "big-data",
+    "section": "MapReduce",
+    "question": "Quelles étapes composent un traitement MapReduce de type WordCount ?",
+    "answer": "Le traitement lit les données, les découpe en splits, exécute les mappers, regroupe et trie les paires intermédiaires lors du shuffle, exécute les reducers puis écrit le résultat dans HDFS.",
+    "context": "Le TP utilise WordCount pour illustrer le calcul distribué et le suivi de jobs sur YARN.",
+    "link": "https://github.com/elomedah/big-data/blob/main/tp/03-yarn-mapreduce/README.md"
+  },
+  {
+    "id": "big-data-011",
+    "repository": "big-data",
+    "section": "Spark",
+    "question": "Quelles notions Spark sont abordées dans le module ?",
+    "answer": "Le module aborde les DataFrames PySpark, la création d’une SparkSession, les transformations et les actions, l’évaluation paresseuse ainsi que la lecture et l’écriture de données dans HDFS.",
+    "context": "Les travaux pratiques introduisent Spark puis l’appliquent à des cas d’analyse de journaux.",
+    "link": "https://github.com/elomedah/big-data/blob/main/tp/04-introduction-spark/README.md"
+  },
+  {
+    "id": "big-data-012",
+    "repository": "big-data",
+    "section": "Hive",
+    "question": "Quel est le rôle de Hive dans l’architecture du projet ?",
+    "answer": "Hive fournit une couche SQL au-dessus des fichiers stockés dans HDFS. Son metastore conserve les métadonnées des bases, tables, colonnes, formats, emplacements et partitions, sans nécessiter le déplacement des données.",
+    "context": "Les TP privilégient les tables externes pour exposer les données du Data Lake.",
+    "link": "https://github.com/elomedah/big-data/blob/main/tp/06-hive-database/README.md"
+  },
+  {
+    "id": "big-data-013",
+    "repository": "big-data",
+    "section": "Hive",
+    "question": "Pourquoi partitionner les tables Hive et quels formats sont proposés pour les analyses ?",
+    "answer": "Le partitionnement permet de filtrer les données, par exemple par date, et de réduire le volume lu par les requêtes. Le TP utilise des formats colonnes comme Parquet ou ORC pour les données traitées.",
+    "context": "Le TP montre aussi comment les partitions Hive correspondent aux dossiers HDFS.",
+    "link": "https://github.com/elomedah/big-data/blob/main/tp/06-hive-database/README.md"
+  },
+  {
+    "id": "big-data-014",
+    "repository": "big-data",
+    "section": "HBase",
+    "question": "Pour quels usages le projet propose-t-il HBase ?",
+    "answer": "HBase sert aux recherches rapides et ciblées, par exemple rechercher un incident par identifiant, obtenir le dernier statut d’une application, retrouver une requête par request_id ou consulter des dépassements SLA récents. Il ne doit pas contenir une copie complète de toutes les données.",
+    "context": "Le modèle doit justifier ses RowKey, familles de colonnes et limites.",
+    "link": "https://github.com/elomedah/big-data/blob/main/tp/08-dora-industrialisation/README.md"
+  },
+  {
+    "id": "big-data-015",
+    "repository": "big-data",
+    "section": "Projet d’industrialisation",
+    "question": "Quels volumes minimaux de données sont prévus pour le projet DORA ?",
+    "answer": "Pour Docker local, le jeu de données doit couvrir au moins 10 jours et 10 000 événements par jour. Pour le cluster Hadoop, le minimum est de 30 jours et 50 000 événements par jour.",
+    "context": "Le dépôt fournit un jeu Docker couvrant décembre 2025, janvier 2026 et février 2026.",
+    "link": "https://github.com/elomedah/big-data/blob/main/tp/08-dora-industrialisation/README.md"
+  },
+  {
+    "id": "big-data-016",
+    "repository": "big-data",
+    "section": "Projet d’industrialisation",
+    "question": "Quels livrables sont attendus pour le projet final DORA ?",
+    "answer": "Les livrables comprennent le code Spark, les scripts Hive et HBase, la documentation de l’architecture et des choix, les résultats et exemples de requêtes, les contrôles de qualité, les rejets, un résumé d’exécution, une analyse et une présentation avec démonstration live de 10 minutes.",
+    "context": "Le rendu doit pouvoir être relancé sur Docker ou sur le cluster à partir du répertoire datalake fourni.",
+    "link": "https://github.com/elomedah/big-data/blob/main/tp/08-dora-industrialisation/README.md"
+  },
+  {
+    "id": "big-data-017",
+    "repository": "big-data",
+    "section": "Projet final",
+    "question": "Quels éléments chaque équipe présente-t-elle lors de la séance finale ?",
+    "answer": "Chaque équipe présente l’architecture proposée, l’organisation du stockage à froid, les traitements Spark, les analyses Hive, le modèle HBase, ses choix techniques ainsi que les limites et perspectives.",
+    "context": "La séance finale est consacrée à la présentation du projet fil rouge.",
+    "link": "https://github.com/elomedah/big-data/blob/main/infra-hadoop/syllabus.md"
+  },
+  {
+    "id": "big-data-018",
+    "repository": "big-data",
+    "section": "Évaluation du projet",
+    "question": "Quels critères sont utilisés pour évaluer le projet d’industrialisation DORA ?",
+    "answer": "L’évaluation porte sur la modélisation, Spark, les performances, Hive, HBase, la traçabilité, la démonstration et l’autonomie de l’équipe pour justifier ses choix.",
+    "context": "Les critères incluent notamment le partitionnement, les requêtes, les RowKey, les contrôles d’audit et la démonstration live.",
+    "link": "https://github.com/elomedah/big-data/blob/main/tp/08-dora-industrialisation/README.md"
+  },
+  {
+    "id": "ia-020",
+    "repository": "ia",
+    "section": "Agents IA",
+    "question": "Quels sont les trois parcours proposés dans la partie Agents IA ?",
+    "answer": "La partie Agents IA propose un parcours pour construire un premier RAG, un parcours qui fait évoluer le RAG vers des agents, puis un parcours consacré à la recherche vectorielle.",
+    "context": "Les parcours sont présentés dans le README du module 03-agent-ia.",
+    "link": "https://github.com/elomedah/ia/blob/main/03-agent-ia/README.md"
+  },
+  {
+    "id": "ia-021",
+    "repository": "ia",
+    "section": "RAG",
+    "question": "Quel assistant construit-on dans le parcours du premier RAG ?",
+    "answer": "Le parcours construit un assistant qui répond aux questions sur les cours du dépôt ia à partir de fiches documentaires, en utilisant d’abord une recherche par mots-clés puis un LLM pour générer la réponse à partir des passages retrouvés.",
+    "context": "Le parcours est rédigé en français et conserve les termes techniques anglais avec leurs explications.",
+    "link": "https://github.com/elomedah/ia/blob/main/03-agent-ia/3.1-rag/README.md"
+  },
+  {
+    "id": "ia-022",
+    "repository": "ia",
+    "section": "RAG",
+    "question": "Quels champs sont utilisés pour la recherche lexicale du RAG ?",
+    "answer": "La recherche lexicale indexe les champs question, answer et section comme champs textuels, et utilise repository comme champ de filtre exact.",
+    "context": "Le parcours utilise minsearch et peut donner plus de poids au champ question pour classer les résultats.",
+    "link": "https://github.com/elomedah/ia/blob/main/03-agent-ia/3.1-rag/3.1.2-search.md"
+  },
+  {
+    "id": "ia-023",
+    "repository": "ia",
+    "section": "Agents IA",
+    "question": "Qu’est-ce qu’un agent dans le parcours du dépôt ia ?",
+    "answer": "Un agent est un programme qui utilise un LLM pour choisir des actions parmi des outils disponibles, exploiter les résultats de ces outils et décider de la suite du traitement.",
+    "context": "Un tool est une fonction que le programme peut exécuter pour le modèle ; dans l’exemple, le tool effectue une recherche documentaire.",
+    "link": "https://github.com/elomedah/ia/blob/main/03-agent-ia/3.2-agents/3.2.1-agents-intro.md"
+  },
+  {
+    "id": "ia-024",
+    "repository": "ia",
+    "section": "Agents IA",
+    "question": "Comment un agent peut-il améliorer la recherche d’un RAG ?",
+    "answer": "L’agent peut demander une recherche, examiner les documents obtenus, reformuler la requête et demander une recherche supplémentaire avant de répondre ou de demander une précision.",
+    "context": "La reformulation ou la recherche supplémentaire peut aider, mais ne garantit pas de retrouver une réponse pertinente.",
+    "link": "https://github.com/elomedah/ia/blob/main/03-agent-ia/3.2-agents/3.2.1-agents-intro.md"
+  },
+  {
+    "id": "ia-025",
+    "repository": "ia",
+    "section": "Agents IA",
+    "question": "Quels composants sont construits pour réaliser l’agent ?",
+    "answer": "Le parcours définit des instructions pour le rôle de l’assistant, des tools pour les actions disponibles et une memory qui correspond à l’historique des échanges. L’agentic loop relie les appels au modèle et l’exécution des outils.",
+    "context": "L’exécution reste limitée par les règles définies dans le programme.",
+    "link": "https://github.com/elomedah/ia/blob/main/03-agent-ia/3.2-agents/3.2.1-agents-intro.md"
+  },
+  {
+    "id": "ia-026",
+    "repository": "ia",
+    "section": "Function calling",
+    "question": "Comment fonctionne le function calling entre le LLM et Python ?",
+    "answer": "Le LLM produit une demande structurée contenant le nom d’une fonction et ses arguments. Le programme vérifie la demande, exécute uniquement le code autorisé, puis renvoie le résultat au modèle.",
+    "context": "Un JSON Schema décrit les arguments attendus, et le programme valide également les valeurs reçues.",
+    "link": "https://github.com/elomedah/ia/blob/main/03-agent-ia/3.2-agents/3.2.3-function-calling.md"
+  },
+  {
+    "id": "ia-027",
+    "repository": "ia",
+    "section": "Sécurité des agents",
+    "question": "Le modèle peut-il choisir librement les fonctions ou les dépôts auxquels accéder ?",
+    "answer": "Non. Le programme exécute uniquement les outils explicitement autorisés. Dans l’exemple, le filtre du dépôt est fixé en Python : le modèle peut choisir les mots-clés de recherche, mais pas changer le dépôt ni obtenir un accès général à Python, à Internet ou à GitHub.",
+    "context": "Le nom de l’outil et ses arguments sont contrôlés avant l’exécution.",
+    "link": "https://github.com/elomedah/ia/blob/main/03-agent-ia/3.2-agents/3.2.3-function-calling.md"
+  },
+  {
+    "id": "ia-028",
+    "repository": "ia",
+    "section": "Agentic loop",
+    "question": "Comment l’agentic loop décide-t-elle de s’arrêter ?",
+    "answer": "La boucle s’arrête lorsque le modèle fournit une réponse finale, lorsque le nombre maximal d’itérations ou d’appels aux outils est atteint, ou lorsque l’appel au modèle n’aboutit pas. Les statuts de limite indiquent que la réponse finale n’a pas été obtenue.",
+    "context": "Les limites max_iterations et max_tool_calls doivent être positives et sont définies par le programme.",
+    "link": "https://github.com/elomedah/ia/blob/main/03-agent-ia/3.2-agents/3.2.4-agentic-loop.md"
+  },
+  {
+    "id": "ia-029",
+    "repository": "ia",
+    "section": "Recherche vectorielle",
+    "question": "À quoi sert la recherche vectorielle dans un RAG ?",
+    "answer": "La recherche vectorielle compare des embeddings, c’est-à-dire des représentations numériques du sens, afin de retrouver des textes proches même lorsque leurs formulations utilisent des mots différents.",
+    "context": "Elle ajoute un modèle d’embeddings, du calcul et du stockage, et n’est pas automatiquement meilleure que la recherche lexicale pour tous les corpus.",
+    "link": "https://github.com/elomedah/ia/blob/main/03-agent-ia/3.3-vector/README.md"
+  },
+  {
+    "id": "ia-030",
+    "repository": "ia",
+    "section": "Recherche vectorielle",
+    "question": "À quel moment calcule-t-on les embeddings des documents et de la question ?",
+    "answer": "Pendant l’ingestion, le système calcule les embeddings des fiches documentaires et les enregistre avec leurs métadonnées. À chaque recherche, il calcule l’embedding de la question puis recherche les documents les plus proches.",
+    "context": "Le LLM de génération rédige ensuite une réponse à partir des fiches retrouvées.",
+    "link": "https://github.com/elomedah/ia/blob/main/03-agent-ia/3.3-vector/3.3.1-intro.md"
+  },
+  {
+    "id": "ia-031",
+    "repository": "ia",
+    "section": "Recherche vectorielle",
+    "question": "Quelle différence le cours fait-il entre recherche lexicale et recherche vectorielle ?",
+    "answer": "La recherche lexicale repère les mots présents dans la requête et reste utile pour les noms propres, les identifiants et les termes exacts. La recherche vectorielle peut rapprocher des paraphrases qui partagent peu ou pas de mots, mais doit être évaluée sur les requêtes du corpus.",
+    "context": "Le cours conserve la recherche lexicale comme baseline avant d’ajouter les embeddings.",
+    "link": "https://github.com/elomedah/ia/blob/main/03-agent-ia/3.3-vector/README.md"
+  },
+  {
+    "id": "ia-032",
+    "repository": "ia",
+    "section": "Évaluation de la recherche",
+    "question": "Comment comparer les recherches lexicales et vectorielles dans le parcours ?",
+    "answer": "Il faut comparer les deux méthodes sur les mêmes documents et requêtes, vérifier les identifiants et liens retrouvés, la pertinence et le rang du document attendu dans le top-k, puis observer le temps et les ressources nécessaires.",
+    "context": "Une liste de résultats non vide ou un score élevé ne suffit pas à démontrer la qualité du retrieval.",
+    "link": "https://github.com/elomedah/ia/blob/main/03-agent-ia/3.3-vector/README.md"
+  },
+  {
+    "id": "ia-033",
+    "repository": "ia",
+    "section": "Recherche vectorielle",
+    "question": "Quelles technologies de recherche vectorielle sont explorées dans le cours ?",
+    "answer": "Le parcours explore les embeddings avec NumPy, la recherche en mémoire avec minsearch, les index persistants avec sqlitesearch et PostgreSQL avec pgvector. ONNX Runtime est proposé comme étape facultative.",
+    "context": "Chaque méthode est intégrée ou comparée au RAG existant.",
+    "link": "https://github.com/elomedah/ia/blob/main/03-agent-ia/3.3-vector/README.md"
+  },
+  {
+    "id": "ia-034",
+    "repository": "ia",
+    "section": "RAG",
+    "question": "Pourquoi conserver les liens des fiches documentaires dans la recherche vectorielle ?",
+    "answer": "Les identifiants et les liens des fiches doivent être conservés dans les résultats afin de comparer le retrieval tout en gardant la provenance des documents utilisés pour répondre.",
+    "context": "Le RAG construit son contexte à partir des fiches retrouvées et conserve leurs liens sources.",
+    "link": "https://github.com/elomedah/ia/blob/main/03-agent-ia/3.3-vector/README.md"
   }
 ]
